@@ -70,3 +70,7 @@ an initially encoded memory. It provides no gate-noise threshold or
 guarantee about the quality of a physical residual before the terminal
 syndrome. See [related work](../references/README.md) for different
 choices of resource and endpoint.
+
+## The cost of returning to the code space
+
+At fixed positive duration, replacing the free terminal syndrome by noisy readings and a record-based Pauli correction raises the cost of returning the encoded state to order d² log d at 1% infidelity. See the [derivation and assumptions](paid-endpoint.md).

@@ -43,6 +43,12 @@ Run `python3 verification/check.py` from the repository root with the
 Python standard library. The [verification guide](verification/README.md)
 explains the three finite checks.
 
+## The cost of returning to the code space
+
+At fixed positive duration, replacing the free terminal syndrome by noisy readings and a record-based Pauli correction raises the cost of returning the encoded state to order d² log d at 1% infidelity.
+
+[Proof and scope](science/paid-endpoint.md) · [Reproduce the calculation](verification/README.md#paid-endpoint)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
