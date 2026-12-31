@@ -1,0 +1,22 @@
+# Toric syndrome sampling
+
+> Four strips monitor the logical parity left ambiguous by the final syndrome.
+> A matching acquisition bound allows adaptive choices of noisy stabilizers.
+
+## Proof routes
+
+- [Overview](README.md) compares lifetimes and per-time costs.
+- [Theorem](science/README.md) specifies continuous depolarization, report flips and terminal resources.
+- [Decoder](science/decoder.md) derives strip width from a spacetime path estimate.
+- [Geometry](science/packing.md) constructs equal-class disjoint subgraphs from dual heights.
+- [Converse](science/converse.md) turns the unresolved parity into an entanglement infidelity bound.
+
+## Study and checks
+
+- [Milestones](learning/README.md) develop the two arguments from stabilizer signs.
+- [Bridge](learning/bridge.md) translates Terhal's homological picture.
+- [References](references/README.md) distinguish physical acquisition, message size and rounds.
+- [Verification](verification/README.md) covers finite packing, a shared observation and two-layer decoding.
+
+All noisy acquisitions count, including repeats. Terminal syndrome and decoding are trusted.
+The matching range restricts the logarithm of lifetime divided by error, with the lattice size included.
