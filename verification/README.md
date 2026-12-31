@@ -44,3 +44,21 @@ against a minimum-size parity fit. The program checks the cut ambiguity
 and the half-fault count. This slice exercises the
 [boundary rule](../science/decoder.md#fitting-the-observed-differences).
 It omits the periodic direction and cannot estimate a toric threshold.
+
+## Paid endpoint
+
+[Proof](../science/paid-endpoint.md) · [Script](check_paid_endpoint.py)
+
+Enumerates every stopped leaf at depth six for adaptive noisy parity observations of four hidden bits. This tests the posterior inequality independently of the torus geometry.
+
+Run with Python 3.11 or later at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_paid_endpoint.py
+```
+
+Expected output follows.
+
+```text
+Adaptive parity records checked: 64
+```

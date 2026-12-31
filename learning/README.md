@@ -218,3 +218,9 @@ Reconcile the two bounds for polynomial and exponential lifetimes.
 Explain why perfect reports or a noisy final syndrome change the question.
 
 Prerequisites — M19, M29 · [Scope](../science/README.md#interpreting-the-cost)
+
+## The cost of returning to the code space
+
+How can a single edge flip invalidate a recovery even when it leaves both winding numbers unchanged?
+
+[Starting result](../science/README.md) · [Solution](../science/paid-endpoint.md) · [Finite example](../verification/check_paid_endpoint.py)
