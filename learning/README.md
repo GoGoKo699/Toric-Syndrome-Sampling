@@ -224,3 +224,9 @@ Prerequisites — M19, M29 · [Scope](../science/README.md#interpreting-the-cost
 How can a single edge flip invalidate a recovery even when it leaves both winding numbers unchanged?
 
 [Starting result](../science/README.md) · [Solution](../science/paid-endpoint.md) · [Finite example](../verification/check_paid_endpoint.py)
+
+## How fast must the last toric reports arrive?
+
+Draw one edge and mark its neighboring stars and faces. An X error changes one pair, a Z error changes the other, and a Y error changes both. For the same amount of evidence a Y error needs only half the observation time. Average the three deadlines before taking the probability of no late marks.
+
+[Follow the argument](../science/terminal-spacing.md) · [Check the example](../verification/check_terminal_spacing.py)

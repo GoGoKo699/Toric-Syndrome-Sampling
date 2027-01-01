@@ -80,3 +80,7 @@ choices of resource and endpoint.
 ## The cost of returning to the code space
 
 At fixed positive duration, replacing the free terminal syndrome by noisy readings and a record-based Pauli correction raises the cost of returning the encoded state to order d² log d at 1% infidelity. See the [derivation and assumptions](paid-endpoint.md).
+
+## [How fast must the last toric reports arrive?](terminal-spacing.md)
+
+For fixed duration and noisy ordinary checks, the best encoded fidelity tends to exp(−5c/(4D)) when τd² ln d tends to c, where D is the Bernoulli divergence between opposite signs.

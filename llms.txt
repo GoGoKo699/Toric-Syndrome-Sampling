@@ -28,3 +28,6 @@ The matching range restricts the logarithm of lifetime divided by error, with th
 
 With a charged noisy endpoint and standard checks, the largest repeat spacing compatible with 99% encoded fidelity scales as 1/(d² log d).
 https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/main/science/last-window.md
+
+How fast must the last toric reports arrive?
+For fixed duration and noisy ordinary checks, the best encoded fidelity tends to exp(−5c/(4D)) when τd² ln d tends to c, where D is the Bernoulli divergence between opposite signs. See science/terminal-spacing.md for the assumptions and proof, learning/README.md for the intuition and verification/check_terminal_spacing.py for the finite check.

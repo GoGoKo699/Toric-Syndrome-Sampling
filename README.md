@@ -57,6 +57,12 @@ At fixed positive duration, replacing the free terminal syndrome by noisy readin
 
 [Proof and scope](science/paid-endpoint.md) · [Reproduce the calculation](verification/README.md#paid-endpoint)
 
+## How fast must the last toric reports arrive?
+
+For fixed duration and noisy ordinary checks, the best encoded fidelity tends to exp(−5c/(4D)) when τd² ln d tends to c, where D is the Bernoulli divergence between opposite signs.
+
+[Derivation](science/terminal-spacing.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_terminal_spacing.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
