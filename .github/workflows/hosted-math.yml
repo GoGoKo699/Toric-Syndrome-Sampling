@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '75d82e4a6feae432d2f2d0b39888b6fbb6adbb31'
+      CAPTURE_REVISION: 'db67872c3716374aa5222768f06d7e52bb2e5ce5'
       PROOF_PAGE: 'science/last-window.md'
     steps:
       - name: Check out validation helper source
