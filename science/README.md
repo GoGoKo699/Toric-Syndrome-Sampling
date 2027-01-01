@@ -6,6 +6,12 @@ around the torus. A sparse schedule can focus on this ambiguity.
 Conversely, every long enough time window can hide many independent ways
 to change one logical parity.
 
+## How closely must the last readings be spaced?
+
+With a charged noisy endpoint and standard checks, the largest repeat spacing compatible with 99% encoded fidelity scales as 1/(d² log d).
+
+[Read the argument](last-window.md) · [Check the example](../verification/check_last_window.py)
+
 ## Noise and measurements
 
 Put one qubit on every edge of a periodic square lattice of side $`d`$.
@@ -22,7 +28,7 @@ event the net Pauli is uniform.
 
 One reading measures any Pauli stabilizer of weight at most a fixed integer
 $`b\ge 4`$ instantaneously. Its reported sign is independently reversed
-with fixed probability $`0\lt q<1/2`$. A Pauli error on an encoded state
+with fixed probability $`0\lt q\lt 1/2`$. A Pauli error on an encoded state
 leaves it a stabilizer eigenstate, so this measurement does not disturb the
 logical input. The controller may adapt times and stabilizers to the past
 record, randomize, repeat checks immediately and use unrestricted classical
@@ -39,7 +45,7 @@ state with an untouched reference after recovery.
 ## Optimal acquisition cost
 
 Fix $`B\ge 8`$ and store for time $`BK`$, where $`K\ge1`$ is an integer.
-For all sufficiently large $`d`$, $`0<\delta\le1/10`$ and
+For all sufficiently large $`d`$, $`0\lt \delta\le1/10`$ and
 $`\log(dK/\delta)\le c d`$ with sufficiently small fixed $`c>0`$,
 the minimum expected cost to achieve error at most $`\delta`$ satisfies
 
