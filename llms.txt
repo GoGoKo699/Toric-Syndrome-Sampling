@@ -25,3 +25,6 @@ The matching range restricts the logarithm of lifetime divided by error, with th
 
 - [Argument and assumptions](science/paid-endpoint.md) — At fixed positive duration, replacing the free terminal syndrome by noisy readings and a record-based Pauli correction raises the cost of returning the encoded state to order d² log d at 1% infidelity.
 - [Finite example](verification/check_paid_endpoint.py) — Enumerates every stopped leaf at depth six for adaptive noisy parity observations of four hidden bits. This tests the posterior inequality independently of the torus geometry.
+
+With a charged noisy endpoint and standard checks, the largest repeat spacing compatible with 99% encoded fidelity scales as 1/(d² log d).
+https://github.com/GoGoKo699/Toric-Syndrome-Sampling/blob/main/science/last-window.md

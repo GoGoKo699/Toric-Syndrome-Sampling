@@ -28,6 +28,14 @@ memory starts encoded, and the model supplies no intermediate quantum
 operations beyond bounded-weight stabilizer measurements and Pauli frame
 updates.
 
+## How closely must the last readings be spaced?
+
+With a charged noisy endpoint and standard checks, the largest repeat spacing compatible with 99% encoded fidelity scales as 1/(d² log d).
+
+[Read the argument](science/last-window.md) · [Check the example](verification/check_last_window.py)
+
+Run `python3 verification/check_last_window.py` from the repository root.
+
 ## Follow the argument
 
 - [Model and theorem](science/README.md) fix the noise and timing assumptions.
