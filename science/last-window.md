@@ -8,7 +8,7 @@ Use the constant number of interval endpoints in the [full readout proof](paid-e
 
 ## Ambiguity in the final interval
 
-Take a matching of M ≥ c₀d² edges with distinct star endpoints. Thin each marked process into independent X-only, Y-only, Z-only and identity processes. Reveal everything except the Z-only events on matching edges during the last
+Take a matching of M ≥ c₀d² edges with distinct star endpoints. Thin each marked process into independent X-only, Y-only, Z-only and identity processes. Keep all independent report flips hidden, including from the stronger decoder. Reveal all physical Pauli events except the Z-only events on matching edges during the last
 
     h = min(T, 1/d, c τ log d)
 
