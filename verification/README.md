@@ -62,3 +62,7 @@ Expected output follows.
 ```text
 Adaptive parity records checked: 64
 ```
+
+## How fast must the last toric reports arrive?
+
+From the project root run `python3 verification/check_terminal_spacing.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/terminal-spacing.md) explains the finite example and its limits.
